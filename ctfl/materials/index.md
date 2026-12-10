@@ -8,7 +8,7 @@
 
 | 章節 | PDF 頁碼 | 重點 |
 | --- | --- | --- |
-| 1. Fundamentals of Testing | 14–23 | 測試目的、七項測試原則、測試活動、Testware、Traceability |
+| [1. Fundamentals of Testing](chapter-01-fundamentals-of-testing.md) | 14–23 | 測試目的、七項測試原則、測試活動、Testware、Traceability |
 | 2. Testing Throughout the Software Development Lifecycle | 24–31 | SDLC、Shift Left、測試層級與類型、Confirmation Testing、Regression Testing、維護測試 |
 | 3. Static Testing | 32–37 | 靜態測試與動態測試的差異、回饋、審查流程與類型 |
 | 4. Test Analysis and Design | 38–46 | 黑箱、白箱與經驗型測試技術、Acceptance Criteria、ATDD |
