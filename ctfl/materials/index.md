@@ -12,7 +12,7 @@
 | [2. Testing Throughout the Software Development Lifecycle](chapter-02-testing-throughout-the-software-development-lifecycle.md) | 24–31 | SDLC、Shift Left、測試層級與類型、Confirmation Testing、Regression Testing、維護測試 |
 | [3. Static Testing](chapter-03-static-testing.md) | 32–37 | 靜態測試與動態測試的差異、回饋、審查流程與類型 |
 | [4. Test Analysis and Design](chapter-04-test-analysis-and-design.md) | 38–46 | 黑箱、白箱與經驗型測試技術、Acceptance Criteria、ATDD |
-| 5. Managing the Test Activities | 47–57 | 測試規劃、估算與排序、風險、進度報告、組態與缺陷管理 |
+| [5. Managing the Test Activities](chapter-05-managing-the-test-activities.md) | 47–57 | 測試規劃、估算與排序、風險、進度報告、組態與缺陷管理 |
 | 6. Test Tools | 58–60 | 測試工具的用途、自動化的效益與風險 |
 
 ## 購物車案例的黑箱測試技術
