@@ -13,7 +13,11 @@
 | [3. Static Testing](chapter-03-static-testing.md) | 32–37 | 靜態測試與動態測試的差異、回饋、審查流程與類型 |
 | [4. Test Analysis and Design](chapter-04-test-analysis-and-design.md) | 38–46 | 黑箱、白箱與經驗型測試技術、Acceptance Criteria、ATDD |
 | [5. Managing the Test Activities](chapter-05-managing-the-test-activities.md) | 47–57 | 測試規劃、估算與排序、風險、進度報告、組態與缺陷管理 |
-| 6. Test Tools | 58–60 | 測試工具的用途、自動化的效益與風險 |
+| [6. Test Tools](chapter-06-test-tools.md) | 58–60 | 測試工具的用途、自動化的效益與風險 |
+
+## 教學影片
+
+見 [CTFL 影片索引](../video/README.md)，內有各章講稿、章末總結與已製作影片的字幕。
 
 ## 購物車案例的黑箱測試技術
 

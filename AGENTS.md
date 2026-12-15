@@ -13,3 +13,13 @@
 - Start each content section or subsection with a one-sentence English takeaway, labeled separately from the source. Then present the complete English excerpt for that section, preserving its paragraph and list order.
 - Put the Traditional Chinese translation immediately after the English excerpt in a collapsed `<details>` block with the summary `繁體中文對照`. Keep the corresponding paragraph and list order, retain key technical terms in English, and use matching references in longer sections if needed.
 - For lists of named principles or similarly parallel concepts, add a quick-reference list or table with the English names and one short Traditional Chinese cue per item. Keep the detailed English text and the full translation below it.
+
+## Slide production
+
+- Use the `ui-ux-pro-max` skill before designing or restyling slides, including slides rendered into instructional videos.
+- Use the CTFL 1.1 video as the visual reference: Swiss minimalism, a light background, deep blue headings, purple highlights, generous spacing, and clear typography.
+- Use Traditional Chinese as the primary language for slides. Wherever practical, retain the original English technical terms alongside their Traditional Chinese equivalents, especially in headings, comparisons, and key takeaways. Match official syllabus terminology and use it consistently in slides and practice questions so learners can map each question to the concept it assesses.
+- Use side-by-side layouts for concepts learners need to distinguish, and reserve space below the content for captions in video slides. Check text contrast and legibility at the final output size.
+- Draft lesson content and narration in Markdown before rendering videos. Include a dedicated chapter-summary page with key takeaways and links to the relevant Learning Objectives or practice questions.
+- Keep CTFL video scripts, subtitles, and local renders in `ctfl/video/`. Version the Markdown and subtitles; ignore rendered media in Git and use YouTube for publishing.
+- Publish one video per CTFL chapter. Keep lesson sections in the Markdown and list section timestamps with Traditional Chinese and English terms in the video index.

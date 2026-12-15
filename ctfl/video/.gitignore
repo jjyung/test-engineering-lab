@@ -1,0 +1,6 @@
+# Rendered media is published to YouTube; keep scripts and subtitles in Git.
+*.mp4
+*.mov
+*.webm
+*.wav
+*.m4a
