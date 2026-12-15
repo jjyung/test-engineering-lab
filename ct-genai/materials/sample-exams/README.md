@@ -4,6 +4,6 @@
 | --- | --- | --- | --- |
 | `set-a/` | v1.1 | [Questions](https://istqb.org/?download_id=6309&sdm_process_download=1) | [Answers](https://istqb.org/?download_id=6301&sdm_process_download=1) |
 
-比照 CTFL，Git 保留樣題索引，題本與解答的 PDF 和逐頁 Markdown 存放在本機 `set-a/`。Markdown 依原始 PDF 頁碼分段，並附上對應的原頁連結。
+比照 CTFL，Git 保留樣題索引，題本與解答的 PDF 和 Markdown 存放在本機 `set-a/`。題本 Markdown 依題號分段；解答 Markdown 依原始 PDF 頁碼分段。
 
 [返回教材首頁](../README.md)
