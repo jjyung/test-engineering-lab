@@ -15,9 +15,9 @@
 
 ## 章級輸出與 YouTube 時間戳
 
-影片與配音預覽由 `.gitignore` 排除；Markdown 與 SRT 保留在 Git。完整影片上傳 YouTube 時，請搭配對應的章級 SRT，並把下列時間戳貼到影片說明。
+六章完整影片已上傳 YouTube，本機 MP4 已移除。下表保留原輸出檔名和對應的章級 SRT；下列時間戳可用於 YouTube 影片說明。Markdown 與 SRT 保留在 Git，媒體輸出由 `.gitignore` 排除。
 
-| 章 | 本機完整影片 | 繁中字幕 |
+| 章 | 原輸出檔名 | 繁中字幕 |
 | --- | --- | --- |
 | 第一章 | `chapter-01-full.mp4` | [SRT](chapter-01-full.srt) |
 | 第二章 | `chapter-02-full.mp4` | [SRT](chapter-02-full.srt) |
