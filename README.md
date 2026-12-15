@@ -12,7 +12,7 @@ The planned case study is an original shopping cart scenario about discounts and
 
 ## Current status
 
-Start with the [CTFL study guide](ctfl/materials/README.md) for a reading plan and syllabus index. [AGENTS.md](AGENTS.md) documents the working conventions. The case study specification, example test cases, and experiment results are still planned. There is no test suite or test command to run yet.
+Start with the [CTFL study guide](ctfl/materials/README.md) for a reading plan and syllabus index, or use the [CT-GenAI materials](ct-genai/materials/README.md) for the official syllabus and sample exam. [AGENTS.md](AGENTS.md) documents the working conventions. The case study specification, example test cases, and experiment results are still planned. There is no test suite or test command to run yet.
 
 ## Roadmap
 
